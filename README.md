@@ -37,7 +37,7 @@ The project uses a hybrid deep learning model for credit score classification. I
 ```bash
 pip install -r requirements.txt
 
-Run the main file
+2. Run the main file
 
 Sample Output:
 
